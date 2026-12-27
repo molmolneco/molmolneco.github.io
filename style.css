@@ -518,3 +518,10 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 @media(prefers-reduced-motion:reduce){
   .work-card:hover .thumb img{transform:none}
 }
+
+/* About panel: hide the hero visual (and its caption) without deleting the files. Remove this block to restore. */
+#about .hero-visual{display:none}
+#about .hero-copy{padding-bottom:48px}
+
+
+
