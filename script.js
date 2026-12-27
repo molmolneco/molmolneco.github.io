@@ -617,3 +617,41 @@ loadContent();
   });
   if (location.hash === "#about") setOpen(true);
 })();
+
+
+// About panel: text list of works, loaded from the same data as WORKS. Remove this block (and the matching style.css block) to revert.
+(async () => {
+  const copy = document.querySelector("#about .hero-copy");
+  if (!copy) return;
+  let works = null;
+  for (const path of ["data/works.json", "works.json"]) {
+    try {
+      const res = await fetch(path);
+      if (!res.ok) continue;
+      const data = await res.json();
+      works = Array.isArray(data) ? data : data.works || data.items;
+      if (Array.isArray(works)) break;
+    } catch (e) { /* try next path */ }
+  }
+  if (!Array.isArray(works) || !works.length) return;
+  const section = document.createElement("section");
+  section.className = "works-list";
+  const heading = document.createElement("h2");
+  heading.textContent = "WORKS LIST";
+  section.appendChild(heading);
+  const list = document.createElement("ul");
+  works
+    .filter(w => w && w.title)
+    .sort((a, b) => String(b.date || b.year || "").localeCompare(String(a.date || a.year || "")))
+    .forEach(w => {
+      const li = document.createElement("li");
+      const date = document.createElement("span");
+      date.className = "works-list-date";
+      date.textContent = String(w.date || w.year || "").replaceAll("-", ".");
+      li.appendChild(date);
+      li.appendChild(document.createTextNode(w.title + (w.artist ? "\uff08" + w.artist + "\uff09" : "")));
+      list.appendChild(li);
+    });
+  section.appendChild(list);
+  copy.appendChild(section);
+})();
