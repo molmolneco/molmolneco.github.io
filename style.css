@@ -543,3 +543,12 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 .works-list li{border-top:none;padding:3px 0}
 .works-list a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
 .works-list a:hover{opacity:.65}
+
+
+/* About panel: works list without heading, smaller, same font as the rest of About. */
+.works-list{font-family:inherit}
+.works-list h2{display:none}
+.works-list h3{font-family:inherit;font-size:13px}
+.works-list h3:first-of-type{margin-top:0}
+.works-list li{font-family:inherit;font-size:12px}
+.works-list a{font-family:inherit}
