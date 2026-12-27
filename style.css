@@ -553,3 +553,4 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 .works-list li{font-family:inherit;font-size:12px}
 .works-list a{font-family:inherit}
 /* About: TOOLSを少し上に詰める */#about .tools{margin-top:-24px}
+/* About: 実績リストのリンクを青色に */.works-list a{color:#2456c8;text-decoration-color:rgba(36,86,200,.45)}
