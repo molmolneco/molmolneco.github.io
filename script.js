@@ -661,7 +661,7 @@ loadContent();
       list = document.createElement("ul");
       section.appendChild(list);
     }
-    const li = document.createElement("li");
+    const li = document.createElement("li"); li.className = "works-list-cat-" + (w.category || "other"); // About: per-category offset (see style.css; remove both to revert)
     const text = "【" + label(w) + "】" + cleanTitle(w) + (w.artist ? " / " + w.artist : "");
     const url = w.video_url || w.youtube_url || w.youtube;
     if (url) {
