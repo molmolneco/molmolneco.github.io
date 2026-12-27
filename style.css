@@ -525,3 +525,4 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 
 
 
+/* About panel: no leftover gap when the bio text is empty. */.hero-bio:empty{display:none}
