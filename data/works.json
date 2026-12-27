@@ -84,6 +84,7 @@
     ],
     "video_url": "https://youtu.be/CsiS51JKU2g?si=eRsuJdwJaNvtxiOp",
     "roles": [
+      "絵コンテ",
       "作画",
       "編集"
     ],
@@ -150,6 +151,7 @@
     "image": "assets/uploads/サムネ.jpg",
     "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
     "roles": [
+      "絵コンテ",
       "作画",
       "編集"
     ],
@@ -192,7 +194,7 @@
     ],
     "video_url": "https://youtu.be/KRkZkiL5T8I?si=jn4x2IZsGOI9E456",
     "roles": [
-      "イメージボード",
+      "絵コンテ",
       "作画",
       "編集"
     ],
@@ -283,9 +285,12 @@
     "type": "アニメーションmv",
     "image": "assets/uploads/5d1HFYmUDYg-maxresdefault.jpg",
     "video_url": "https://youtu.be/5d1HFYmUDYg",
-    "roles_other": "アニメーション",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: しののね / Animator: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -297,9 +302,12 @@
     "type": "リリックビデオ",
     "image": "assets/uploads/4SQ6nBTLRJg-maxresdefault.jpg",
     "video_url": "https://youtu.be/4SQ6nBTLRJg",
-    "roles_other": "動画制作",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: RAT / Movie: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -311,9 +319,12 @@
     "type": "アニメーションmv",
     "image": "assets/uploads/cnwzhhU5zow-hqdefault.jpg",
     "video_url": "https://youtu.be/cnwzhhU5zow",
-    "roles_other": "イラスト・動画制作",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: デカニ / Illustration & Movie: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -325,9 +336,12 @@
     "type": "アニメーションmv",
     "image": "assets/uploads/xNnBxre7Mrc-maxresdefault.jpg",
     "video_url": "https://youtu.be/xNnBxre7Mrc",
-    "roles_other": "動画制作",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: N243(ナナシ) / Movie: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -339,9 +353,12 @@
     "type": "リリックビデオ",
     "image": "assets/uploads/J-CUY2MqYSA-maxresdefault.jpg",
     "video_url": "https://youtu.be/J-CUY2MqYSA",
-    "roles_other": "イラスト・アニメーション",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: 未椛 / Illustration & Animation: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -353,9 +370,12 @@
     "type": "アニメーションmv",
     "image": "assets/uploads/rHi-p0Ui1bc-maxresdefault.jpg",
     "video_url": "https://youtu.be/rHi-p0Ui1bc",
-    "roles_other": "動画制作",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: 木村四月 / Movie: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -367,9 +387,12 @@
     "type": "アニメーションmv",
     "image": "assets/uploads/t8SXBtvVKt8-maxresdefault.jpg",
     "video_url": "https://youtu.be/t8SXBtvVKt8",
-    "roles_other": "イラスト・動画制作",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Music: デカニ / Illustration & Movie: mol",
-    "roles": [],
     "software": []
   },
   {
@@ -381,9 +404,12 @@
     "type": "アニメーションmv",
     "image": "assets/uploads/HIpW2W3kVOk-frame10s.jpg",
     "video_url": "https://youtu.be/HIpW2W3kVOk",
-    "roles_other": "動画制作",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
     "description": "Vocal: 歌愛ユキ / Music & Lyrics: 蒼二才 / Movie: mol / Mix & solo: 水とアルコール / Bass: ま子 / Drums: あーさー / Piano: つぐ",
-    "roles": [],
     "software": []
   }
 ]
