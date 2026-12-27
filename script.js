@@ -472,7 +472,7 @@ function renderWork(item, i) {
 
   const sub = document.createElement("p");
   sub.className = "work-sub";
-  sub.textContent = [item.artist, item.type].filter(Boolean).join(" / ");
+  sub.textContent = [item.artist].filter(Boolean).join(" / ");
 
   left.append(title, sub);
 
