@@ -565,3 +565,6 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 
 
 
+
+/* PERSONAL WORKS grid: 3 columns on PC with the same staircase as WORKS (0/40/80px). Mobile unchanged. Remove this block to revert. */
+@media(min-width:821px){.personal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.personal-grid.personal-grid>*:nth-child(3n+1){transform:none}.personal-grid.personal-grid>*:nth-child(3n+2){transform:translateY(40px)}.personal-grid.personal-grid>*:nth-child(3n){transform:translateY(80px)}}
