@@ -245,5 +245,19 @@
       "Premiere Pro"
     ],
     "description": "Vocal: アン / Music: ヒカリ / Guitar: Aobato Studio / Piano: iroha / Soprano Recorder: ぱとり / Bass: Moiri / Drums: Taiki Mizumoto / Mixing＆Mastering: 中村フミト / Movie: mol"
+  },
+  {
+    "title": "軽音部(群像) mv",
+    "artist": "jasui vision",
+    "year": "2024",
+    "date": "2024-12-07",
+    "category": "mv",
+    "type": "リリックビデオ",
+    "image": "assets/uploads/keionbu-maxresdefault.jpg",
+    "video_url": "https://youtu.be/X7FW47rcz7E",
+    "roles_other": "アニメーション（提供のみ）",
+    "description": "Music: jasui vision / Animation: mol（アニメーション提供のみ）",
+    "roles": [],
+    "software": []
   }
 ]
