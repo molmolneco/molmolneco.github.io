@@ -371,5 +371,19 @@
     "description": "Music: デカニ / Illustration & Movie: mol",
     "roles": [],
     "software": []
+  },
+  {
+    "title": "私の心を波立てるのは、あなただけであればいい mv",
+    "artist": "蒼二才",
+    "year": "2025",
+    "date": "2025-12-28",
+    "category": "mv",
+    "type": "アニメーションmv",
+    "image": "assets/uploads/HIpW2W3kVOk-frame10s.jpg",
+    "video_url": "https://youtu.be/HIpW2W3kVOk",
+    "roles_other": "動画制作",
+    "description": "Vocal: 歌愛ユキ / Music & Lyrics: 蒼二才 / Movie: mol / Mix & solo: 水とアルコール / Bass: ま子 / Drums: あーさー / Piano: つぐ",
+    "roles": [],
+    "software": []
   }
 ]
