@@ -575,3 +575,45 @@ dialog.addEventListener("click", e => {
 });
 
 loadContent();
+
+
+// Works-first layout: About opens from the header icon. Remove this block (and the matching style.css block) to revert.
+(() => {
+  const toggle = document.querySelector(".wordmark");
+  const panel = document.getElementById("about");
+  if (!toggle || !panel) return;
+  const backdrop = document.createElement("div");
+  backdrop.className = "about-backdrop";
+  backdrop.hidden = true;
+  document.body.appendChild(backdrop);
+  const close = document.createElement("button");
+  close.type = "button";
+  close.className = "about-close";
+  close.textContent = "\u00d7";
+  close.setAttribute("aria-label", "About\u3092\u9589\u3058\u308b");
+  panel.appendChild(close);
+  toggle.setAttribute("aria-haspopup", "dialog");
+  toggle.setAttribute("aria-controls", "about");
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-label", "About\u3092\u958b\u304f");
+  toggle.title = "About";
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "true");
+  panel.setAttribute("aria-label", "About");
+  const navAbout = document.querySelector('nav a[href="#about"]');
+  if (navAbout) { navAbout.href = "#personal"; navAbout.textContent = "PERSONAL"; }
+  function setOpen(open) {
+    document.body.classList.toggle("about-open", open);
+    backdrop.hidden = !open;
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "About\u3092\u9589\u3058\u308b" : "About\u3092\u958b\u304f");
+    if (open) close.focus({ preventScroll: true });
+  }
+  toggle.addEventListener("click", e => { e.preventDefault(); setOpen(!document.body.classList.contains("about-open")); });
+  close.addEventListener("click", () => { setOpen(false); toggle.focus({ preventScroll: true }); });
+  backdrop.addEventListener("click", () => setOpen(false));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && document.body.classList.contains("about-open")) { setOpen(false); toggle.focus({ preventScroll: true }); }
+  });
+  if (location.hash === "#about") setOpen(true);
+})();
