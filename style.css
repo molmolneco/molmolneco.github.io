@@ -552,3 +552,4 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 .works-list h3:first-of-type{margin-top:0}
 .works-list li{font-family:inherit;font-size:12px}
 .works-list a{font-family:inherit}
+/* About: TOOLSを少し上に詰める */#about .tools{margin-top:-24px}
