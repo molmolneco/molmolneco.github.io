@@ -62,6 +62,27 @@ nav{
 nav a:hover,.hero-links a:hover,.contact-socials a:hover{color:#111}
 
 
+/* Works-first layout: works are the main content; About opens from the header icon. Remove this block (and the matching script.js block) to revert. */
+.site-header{z-index:90!important}
+main{display:flex;flex-direction:column}
+#works{order:1;padding-top:44px}
+#personal{order:2}
+#contact{order:3}
+#about{display:none}
+body.about-open{overflow:hidden}
+body.about-open #about{display:block;position:fixed;top:78px;left:0;bottom:0;width:min(560px,94vw);min-height:0;overflow-y:auto;background:var(--paper);z-index:81;padding:0 0 48px;box-shadow:24px 0 60px rgba(23,23,23,.16);animation:about-in .28s ease both}
+@keyframes about-in{from{transform:translateX(-24px);opacity:0}to{transform:none;opacity:1}}
+.about-backdrop{position:fixed;inset:0;background:rgba(23,23,23,.36);z-index:80}
+#about .hero-copy{padding:52px 44px 0}
+#about .hero-visual{margin:36px 44px 0;height:min(430px,76vw);width:auto}
+.about-close{position:absolute;top:16px;right:16px;width:40px;height:40px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;z-index:2}
+.about-close:hover{background:var(--soft)}
+.wordmark{cursor:pointer}
+.wordmark .header-icon{transition:transform .25s ease}
+.wordmark:hover .header-icon,.wordmark:focus-visible .header-icon{transform:rotate(-6deg) scale(1.1)}
+@media(max-width:760px){#works{padding-top:32px}body.about-open #about{top:64px}#about .hero-copy{padding:44px 24px 0}#about .hero-visual{margin:28px 24px 0}}
+
+
 /* PLAYFUL ACCENTS (revert this commit to remove) */
 
 
