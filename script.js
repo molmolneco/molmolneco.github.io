@@ -634,24 +634,47 @@ loadContent();
     } catch (e) { /* try next path */ }
   }
   if (!Array.isArray(works) || !works.length) return;
+  const label = w => {
+    const type = String(w.type || "");
+    if (type.includes("ジャケット") || String(w.title).includes("ジャケット制作")) return "ジャケットイラスト";
+    if (w.category === "mv") return "MV";
+    if (w.category === "animation") return "アニメーション";
+    if (w.category === "illustration") return "イラスト";
+    return type || "その他";
+  };
+  const cleanTitle = w => String(w.title).replace(/\s*mv$/i, "").replace(/ジャケット制作$/, "").trim();
   const section = document.createElement("section");
   section.className = "works-list";
   const heading = document.createElement("h2");
-  heading.textContent = "WORKS LIST";
+  heading.textContent = "案件実績";
   section.appendChild(heading);
-  const list = document.createElement("ul");
-  works
-    .filter(w => w && w.title)
-    .sort((a, b) => String(b.date || b.year || "").localeCompare(String(a.date || a.year || "")))
-    .forEach(w => {
-      const li = document.createElement("li");
-      const date = document.createElement("span");
-      date.className = "works-list-date";
-      date.textContent = String(w.date || w.year || "").replaceAll("-", ".");
-      li.appendChild(date);
-      li.appendChild(document.createTextNode(w.title + (w.artist ? "\uff08" + w.artist + "\uff09" : "")));
-      list.appendChild(li);
-    });
-  section.appendChild(list);
+  const sorted = works.filter(w => w && w.title).sort((a, b) => String(b.date || b.year || "").localeCompare(String(a.date || a.year || "")));
+  let currentYear = null;
+  let list = null;
+  sorted.forEach(w => {
+    const year = String(w.date || w.year || "").slice(0, 4);
+    if (year !== currentYear) {
+      currentYear = year;
+      const yearHeading = document.createElement("h3");
+      yearHeading.textContent = year;
+      section.appendChild(yearHeading);
+      list = document.createElement("ul");
+      section.appendChild(list);
+    }
+    const li = document.createElement("li");
+    const text = "【" + label(w) + "】" + cleanTitle(w) + (w.artist ? " / " + w.artist : "");
+    const url = w.video_url || w.youtube_url || w.youtube;
+    if (url) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = text;
+      li.appendChild(a);
+    } else {
+      li.textContent = text;
+    }
+    list.appendChild(li);
+  });
   copy.appendChild(section);
 })();
