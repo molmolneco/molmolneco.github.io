@@ -568,3 +568,20 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 
 /* PERSONAL WORKS grid: 3 columns on PC with the same staircase as WORKS (0/40/80px). Mobile unchanged. Remove this block to revert. */
 @media(min-width:761px){.personal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.personal-grid.personal-grid>*:nth-child(3n+1){transform:none}.personal-grid.personal-grid>*:nth-child(3n+2){transform:translateY(40px)}.personal-grid.personal-grid>*:nth-child(3n){transform:translateY(80px)}}
+
+
+/* Electronics gimmicks: resistor color bands under thumbnails + terminal-block mail link. Remove this block to revert. */
+.work-card{--band:#8a7355;--band2:#b8a888}
+.work-card[data-category="mv"]{--band:#a8543f;--band2:#c98a4b}
+.work-card[data-category="animation"]{--band:#4f6f9f;--band2:#7d9bb8}
+.work-card[data-category="illustration"]{--band:#7a5f8f;--band2:#a58bb5}
+.work-meta{position:relative;padding-top:25px}
+.work-meta::before{content:"";position:absolute;top:9px;left:0;right:0;height:6px;border-radius:3px;background:linear-gradient(90deg,#c7c7c0 0 14px,#ddcda6 14px 30px,var(--band) 30px 38px,#ddcda6 38px 44px,var(--band2) 44px 52px,#ddcda6 52px 58px,var(--band) 58px 66px,#ddcda6 66px calc(100% - 38px),#c2a24d calc(100% - 38px) calc(100% - 30px),#ddcda6 calc(100% - 30px) calc(100% - 14px),#c7c7c0 calc(100% - 14px));box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -1px 0 rgba(90,70,40,.18)}
+.mail-link{position:relative;display:inline-block;max-width:100%;padding:18px 38px;border:1px solid #cfcec4;border-radius:7px;background:linear-gradient(180deg,#f8f8f4,#eeeee7);box-shadow:inset 0 1px 0 #fff,inset 0 -8px 14px rgba(0,0,0,.035),0 1px 2px rgba(0,0,0,.05);overflow-wrap:anywhere;transition:border-color .2s,background .2s}
+.mail-link::before,.mail-link::after{content:"";position:absolute;top:50%;width:16px;height:16px;border:1px solid #a9a9a0;border-radius:50%;background:linear-gradient(45deg,transparent 44%,#8f8f86 44% 56%,transparent 56%),radial-gradient(circle at 35% 30%,#f4f4ef,#cfcfc7 62%,#a9a9a0);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);transform:translateY(-50%);transition:transform .35s}
+.mail-link::before{left:11px}
+.mail-link::after{right:11px}
+.mail-link:hover{border-color:#a9a99d;background:linear-gradient(180deg,#fbfbf7,#f2f2ea)}
+.mail-link:hover::before,.mail-link:hover::after{transform:translateY(-50%) rotate(35deg)}
+@media(max-width:760px){.work-meta{padding-top:19px}.work-meta::before{top:7px;height:5px}.mail-link{padding:16px 34px;font-size:13px}.mail-link::before{left:9px}.mail-link::after{right:9px}}
+@media(prefers-reduced-motion:reduce){.mail-link::before,.mail-link::after{transition:none}.mail-link:hover::before,.mail-link:hover::after{transform:translateY(-50%)}}
